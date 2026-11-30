@@ -426,7 +426,7 @@ html{overflow:hidden;overscroll-behavior:none}
 <div class="modal" id="settingsModal" onclick="if(event.target===this)closeSettings()"><div class="sheet">
   <div class="sheet-head"><b>تنظیمات NOVA</b><button class="icon-btn" onclick="closeSettings()" aria-label="بستن"><svg class="i"><use href="#i-x"/></svg></button></div>
   <div class="field"><label>حساب Puter</label><div class="acc-row"><span id="accName">—</span><button onclick="switchAccount()">خروج / تعویض حساب</button></div></div>
-  <div class="field"><label>مصرف و قیمت‌ها</label><div class="link-row"><a class="link-btn" href="https://puter.com/#account" target="_blank" rel="noopener noreferrer">مقدار مصرف</a><a class="link-btn" href="https://developer.puter.com/ai/models/" target="_blank" rel="noopener noreferrer">مدل‌ها و قیمت‌ها</a></div></div>
+  <div class="field"><label>مصرف و قیمت‌ها</label><div class="link-row"><a class="link-btn" href="https://puter.com/#usage" target="_blank" rel="noopener noreferrer">مقدار مصرف</a><a class="link-btn" href="https://developer.puter.com/ai/models/" target="_blank" rel="noopener noreferrer">مدل‌ها و قیمت‌ها</a></div></div>
   <div class="field"><label>دستور اختصاصی هوش مصنوعی (System Prompt)</label><textarea id="systemPrompt" placeholder="مثلاً: تو یک دستیار فارسی‌زبان حرفه‌ای هستی..."></textarea></div>
   <div class="row2"><button class="btn-main" onclick="saveSettings()">ذخیره</button><button class="btn-soft" onclick="resetSettings()">بازگشت به پیش‌فرض</button></div>
   <div class="row2"><button class="btn-danger" id="delAllBtn" onclick="deleteAllChats()">حذف همه گفتگوها</button></div>
